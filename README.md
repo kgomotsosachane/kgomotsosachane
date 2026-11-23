@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kgomotso Sachane</h1>
-<h3 align="center">Software Developer | Data Engineering | Python • Java • PHP • SQL • dbt</h3>
+<h3 align="center">Aspiring Software Developer | Data Engineer | Python • Java • PHP • SQL • dbt</h3>
 
 <p align="center">
   <em>I build clean, tested software and the data pipelines that power it.</em>
