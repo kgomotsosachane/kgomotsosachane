@@ -1,21 +1,23 @@
 <h1 align="center">Hi 👋, I'm Kgomotso Sachane</h1>
-<h3 align="center">Aspiring Software Developer | Data Engineer | Python • Java • PHP • SQL • dbt</h3>
+<h3 align="center">Aspiring Software Developer | Java • C# • ASP.NET • PHP • SQL</h3>
 
 <p align="center">
-  <em>I build clean, tested software and the data pipelines that power it.</em>
+  <em>I build clean, reliable, well-tested applications.</em>
 </p>
 
 ---
 
 ## 💻 About Me
 
-I'm a **software developer with a strong data focus**. I enjoy writing maintainable, well-tested code and using it to build reliable, scalable data solutions, from application logic to data pipelines.
+I'm an **aspiring software developer** who builds clean, reliable, well-tested applications.
 
-- 💡 Software engineering foundations in **Java, Python, PHP, and JavaScript**
-- 🗄️ Data skills in **SQL, PySpark, and dbt**
-- 🧪 Test-driven mindset with **pytest** and **JUnit**
-- 🎯 Goal: Become a professional **Software / Data Engineer**
-- 💬 Ask me about **Java, Python, SQL, Git, and data engineering fundamentals**
+I work with **Java** and **C#**, and build web applications using **ASP.NET, HTML5, CSS3, JavaScript, and PHP**. I apply object-oriented design, write tests with **JUnit**, and use **Git and GitHub** for version control. I'm also comfortable working with SQL databases, including **MySQL** and **PostgreSQL**.
+
+- 💡 Object-oriented design in **Java** and **C#**
+- 🌐 Web applications with **ASP.NET, PHP, and JavaScript**
+- 🧪 Test-driven mindset with **JUnit**
+- 🎯 Goal: Grow into a professional Software Developer
+- 💬 Ask me about **Java, C#, ASP.NET, SQL, and Git**
 
 ---
 
@@ -23,10 +25,10 @@ I'm a **software developer with a strong data focus**. I enjoy writing maintaina
 
 | | |
 |---|---|
-| **Software Development** | Object-oriented programming, clean code, version control, and unit testing |
-| **Web Development** | Building responsive websites and web applications with HTML, CSS, JavaScript, Tailwind CSS, and PHP |
-| **Databases** | Designing relational databases, writing optimised SQL queries, and working with MySQL and PostgreSQL |
-| **Data Engineering** | ETL/ELT pipelines, data modelling, data warehousing, and transformations with PySpark and dbt |
+| **Software Development** | Object-oriented design, clean code, version control, and unit testing |
+| **Web Development** | Building responsive websites and web applications with ASP.NET, HTML5, CSS3, JavaScript, and PHP |
+| **Databases** | Designing relational databases and writing SQL queries with MySQL and PostgreSQL |
+| **Testing & Tools** | Unit testing with JUnit, and version control with Git and GitHub |
 
 ---
 
@@ -35,30 +37,27 @@ I'm a **software developer with a strong data focus**. I enjoy writing maintaina
 ### Languages & Web
 <table>
 <tr>
-<td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48"/><br><strong>Python</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" height="48"/><br><strong>Java</strong></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48"/><br><strong>C#</strong></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48"/><br><strong>ASP.NET</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=php" width="48" height="48"/><br><strong>PHP</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48"/><br><strong>JavaScript</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48"/><br><strong>HTML5</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48"/><br><strong>CSS3</strong></td>
-<td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48"/><br><strong>Tailwind CSS</strong></td>
 </tr>
 </table>
 
-### Data
+### Databases
 <table>
 <tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48"/><br><strong>MySQL</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48"/><br><strong>PostgreSQL</strong></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/apachespark" width="48" height="48"/><br><strong>PySpark</strong></td>
-<td align="center" width="96"><img src="https://raw.githubusercontent.com/kgomotsosachane/kgomotsosachane/main/assets/dbt.png" width="48" height="48" alt="dbt"/><br><strong>dbt</strong></td>
 </tr>
 </table>
 
 ### Testing & Dev Tools
 <table>
 <tr>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/pytest" width="48" height="48"/><br><strong>pytest</strong></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/junit5" width="48" height="48"/><br><strong>JUnit</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48"/><br><strong>Git</strong></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48"/><br><strong>GitHub</strong></td>
@@ -67,16 +66,16 @@ I'm a **software developer with a strong data focus**. I enjoy writing maintaina
 </tr>
 </table>
 
+---
 
 ## 📚 Currently Learning
 
-- ⚡ PySpark
-- 🛠️ dbt
-- 🔄 Apache Airflow
-- 📊 Data Warehousing & 📦 ETL Pipelines
+- 🧱 Object-Oriented Programming in **C#**
+- 🌐 **ASP.NET Core** fundamentals
+- 🗄️ Building data-driven web apps with **SQL databases**
 
 <div align="center">
 
-### *"Writing code that works, and data pipelines that last."*
+### *"Writing code that works, and applications that last."*
 
 </div>
